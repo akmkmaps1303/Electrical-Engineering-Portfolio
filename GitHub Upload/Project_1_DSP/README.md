@@ -12,9 +12,9 @@ The project explores digital audio sampling, frequency-domain analysis, embedded
 
 ![Completed hardware prototype](Documentation/prototype.jpg)
 
-![OLED displaying the frequency spectrum](Documentation/oled_display.jpg)
+![OLED displaying the frequency spectrum](Documentation/oled_display_1000hz.jpg)
 
-![Frequency-test setup](Documentation/testing_setup.jpg)
+![Frequency-test setup](Documentation/1000hz_tone_near_microphone.jpg)
 
 > **Note:** Image links assume these exact filenames. If your photos have different names or extensions, update the paths above.
 
