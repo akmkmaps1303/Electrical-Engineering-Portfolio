@@ -11,7 +11,7 @@ Welcome to my electrical engineering portfolio. My projects explore embedded sys
 
 | Project | Engineering Field | Status |
 |---|---|---|
-| [01 — Real-Time Audio Spectrum Analyzer](./GitHub%20Upload/Project_1_Audio_Spectrum_Analyzer/) | Digital Signal Processing | ✅ Completed |
+| [01 — Real-Time Audio Spectrum Analyzer](./GitHub%20Upload/Project_1_DSP) | Digital Signal Processing | ✅ Completed |
 | [02 — Vibration Monitoring and Classification](./GitHub%20Upload/Project_2_Vibration/) | Embedded Systems & Machine Learning | ✅ Completed |
 | 03 — Servo Control System | Control Systems & Robotics | Planned |
 
@@ -33,7 +33,7 @@ Developed an ESP32-based audio spectrum analyzer capable of capturing audio sign
 
 `ESP32` `INMP441` `OLED` `C++` `Arduino IDE` `FFT`
 
-[View Complete Project →](./GitHub%20Upload/Project_1_Audio_Spectrum_Analyzer/)
+[View Complete Project →](./GitHub%20Upload/Project_1_DSP)
 
 ---
 
