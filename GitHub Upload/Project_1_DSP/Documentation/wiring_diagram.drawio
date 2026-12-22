@@ -1,0 +1,63 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="VfmJGFuz2Ya_vJjsreZr">
+    <mxGraphModel dx="733" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CP_cyKocS11wWmvwky-R-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="ESP32:&lt;div&gt;-GPIO21&lt;/div&gt;&lt;div&gt;-GPIO22&lt;/div&gt;&lt;div&gt;-GPIO25&lt;/div&gt;&lt;div&gt;-GPIO26&lt;/div&gt;&lt;div&gt;-GPIO33&lt;/div&gt;&lt;div&gt;-3V3&lt;/div&gt;&lt;div&gt;-GND&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="310" x="230" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-3" edge="1" parent="1" source="CP_cyKocS11wWmvwky-R-1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="320" y="410" as="sourcePoint" />
+            <mxPoint x="385" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-4" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="290" y="460" as="sourcePoint" />
+            <mxPoint x="390" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-5" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=7;dashed=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="290" y="460" as="sourcePoint" />
+            <mxPoint x="290" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-6" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;startArrow=none;startFill=0;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="380" y="460" as="sourcePoint" />
+            <mxPoint x="470" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-7" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=7;dashed=1;startArrow=none;startFill=0;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="470" y="460" as="sourcePoint" />
+            <mxPoint x="470" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);dashed=1;dashPattern=8 8;" value="INMP441&lt;div&gt;Microphone&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="440" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);" value="SSD1306&lt;div&gt;OLED Display&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="470" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="INMP441 Microphone:&lt;div&gt;- SD&lt;/div&gt;&lt;div&gt;- WS&lt;/div&gt;&lt;div&gt;- SCK&lt;/div&gt;&lt;div&gt;- VDD&lt;/div&gt;&lt;div&gt;- GND&lt;/div&gt;&lt;div&gt;-L/R&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="130" x="100" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="CP_cyKocS11wWmvwky-R-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="SSD1306 OLED Display:&lt;div&gt;- SDA&lt;/div&gt;&lt;div&gt;- SCL&lt;/div&gt;&lt;div&gt;- VCC&lt;/div&gt;&lt;div&gt;-GND&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="590" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
