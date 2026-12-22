@@ -30,7 +30,7 @@ An ADXL345 on the stationary fan base measured vibration along three axes. An ES
 
 ![Signal connections between the ESP32 and the ADXL345](Circuit%20Diagram/ESP32_ADXL345_Wiring.png)
 
-The [Arduino sketch](Arduino%20Code/ADXL345_Fast_CSV_Stream/ADXL345_Fast_CSV_Stream.ino) configures a nominal 100 Hz sensor output rate. The recorded timestamps were 11 ms apart, giving an effective logging rate of **90.91 samples/s**. After five seconds for the fan to settle, the logger collected 910 consecutive readings per trial, spanning 9.999 seconds. A timing gap restarted the recording window.
+The [Arduino sketch](./Arduino_Code/ADXL345_Fast_CSV_Stream/ADXL345_Fast_CSV_Stream.ino) configures a nominal 100 Hz sensor output rate. The recorded timestamps were 11 ms apart, giving an effective logging rate of **90.91 samples/s**. After five seconds for the fan to settle, the logger collected 910 consecutive readings per trial, spanning 9.999 seconds. A timing gap restarted the recording window.
 
 ## Signal processing
 
