@@ -1,0 +1,4 @@
+method,correct,total,accuracy
+RMS_only,10,12,0.8333333333333334
+Axes_FFT,11,12,0.9166666666666666
+Peak_only,9,12,0.75
